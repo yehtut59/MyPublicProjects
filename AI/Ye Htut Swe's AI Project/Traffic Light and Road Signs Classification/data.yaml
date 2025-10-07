@@ -1,0 +1,26 @@
+# path: /home/yhs/Desktop/AI/Image_detect/data
+# train: images
+# val: images
+
+# names:
+# 0: traffic light
+
+
+# path: /home/yhs/Desktop/AI/Image_detect/data
+train: data/images  # <-- Full path to your dataset folder
+val: val/images
+
+names:
+  0: green traffic light
+  1: no entry
+  2: red traffic light
+  3: speed limit
+  4: stop sign
+  5: turn left
+  6: turn right
+  7: u turn
+  8: yellow traffic light
+ 
+   
+   
+

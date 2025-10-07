@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Add Subjects</title>
+        <link rel="stylesheet" href="../css/bootstrap/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/main.css">
+        <script src="../js/add.js"></script>
+    </head>
+
+    <body>
+        <div class="header">
+            <h1>School Management</h1>
+        </div>
+        <form action="../php/add_data.php" method="post">
+            <input type="hidden" name="type" value="subjects"/>
+            <div style="display: flex;flex-wrap: nowrap;">
+                <div class="sidebar">
+                    <div class="container">
+                        <div class="row">
+                            <!-- Sidebar -->
+                            <a class="p-3 sidebardiv" href="home.php">Home</a>
+                            <a class="mt-4 p-3 sidebardiv" href="student.php">Students</a>
+                            <a class="mt-4 p-3 sidebardiv" href="teacher.php">Teachers</a>
+                            
+                            <a class="mt-4 p-3 sidebardiv" href="subjects.php">Subjects</a>
+                            <a class="mt-4 p-3 sidebardiv" href="about.html">About</a>
+        
+                        </div>
+                    </div>
+                </div>
+                <div class="w-100">
+                    <div class="row">
+                        
+                        <div class="col-10 pt-5 text-start px-5 align-middle ">
+                            <h2>Subjects Create</h2>
+                        </div>
+                        <div class="col-1"></div>
+                    </div>
+                    <hr/>
+                    <div class="row">
+                        <div class="col-1"></div>
+                        <div class="col-10">
+                            <div class="card">
+                                <div class="card-body p-4">
+                                    <form>
+                                        <div class="mb-3">
+                                            <label for="name" class="form-label">Name</label>
+                                            <input type="text" class="form-control" name="name" placeholder="Enter subject name....">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="text" class="form-label">Short Name</label>
+                                            <input type="text" class="form-control" name="short_name" placeholder="Enter short name....">
+                                        </div>
+                        </div>
+                        <div class="col-1"></div>
+                    </div>
+                    <div class="row">
+                        <div class="col-1"></div>
+                        <div class="col-10">
+                            <button type="submit" class="btn btn-primary float-start hbtn" >Add</button>
+                            <button type="button" onclick="cancelAdd('subjects')" class="btn btn-danger float-start hbtn" >Cancel</button>
+                        </div>
+                        <div class="col-1"></div>
+                        <hr/>
+                    </div>
+                </div>
+            </div>
+        </form>
+        
+            
+    </body>
+</html>

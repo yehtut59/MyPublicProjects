@@ -1,0 +1,9 @@
+green traffic light
+no entry
+red traffic light
+speed limit
+stop sign
+turn left
+turn right
+u turn
+yellow traffic light

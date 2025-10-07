@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "green traffic light"
+    },
+    {
+      "id": 1,
+      "name": "no entry"
+    },
+    {
+      "id": 2,
+      "name": "red traffic light"
+    },
+    {
+      "id": 3,
+      "name": "speed limit"
+    },
+    {
+      "id": 4,
+      "name": "stop sign"
+    },
+    {
+      "id": 5,
+      "name": "trun left"
+    },
+    {
+      "id": 6,
+      "name": "trun right"
+    },
+    {
+      "id": 7,
+      "name": "u turn"
+    },
+    {
+      "id": 8,
+      "name": "yellow traffic light"
+    },
+    {
+      "id": 9,
+      "name": "turn left"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
